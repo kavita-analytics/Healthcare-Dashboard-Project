@@ -66,7 +66,7 @@ This dashboard serves as a decision-support tool for hospital administrators, fi
 ![Patient and Financial Overview](https://github.com/kavita-analytics/Healthcare-Dashboard-Project/blob/main/Patient%20Analysis.png)
 
 ### 2. Hospital & Recovery Performance
-![Hospital and Recovery Performance](image_page2.png)
+![Hospital and Recovery Performance](https://github.com/kavita-analytics/Healthcare-Dashboard-Project/blob/main/Doctor%20Analysis.png)
 
 ## 🏁 Conclusion
 This dashboard bridges the gap between raw clinical data and strategic healthcare management. By integrating patient billing with hospital recovery metrics, decision-makers can easily spot high-cost areas, balance doctor workloads, and benchmark hospital performance to enhance patient care quality.
