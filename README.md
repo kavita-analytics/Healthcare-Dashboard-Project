@@ -60,6 +60,13 @@ This dashboard serves as a decision-support tool for hospital administrators, fi
 - **Treatment Distribution:** Evaluated patient counts across **Surgery, Counseling, Medication, and Physical Therapy** segmented by gender and hospital.
 
 ---
+## 📸 Dashboard Previews
+
+### 1. Patient & Financial Overview
+![Patient and Financial Overview](image_page1.png)
+
+### 2. Hospital & Recovery Performance
+![Hospital and Recovery Performance](image_page2.png)
 
 ## 🏁 Conclusion
 This dashboard bridges the gap between raw clinical data and strategic healthcare management. By integrating patient billing with hospital recovery metrics, decision-makers can easily spot high-cost areas, balance doctor workloads, and benchmark hospital performance to enhance patient care quality.
