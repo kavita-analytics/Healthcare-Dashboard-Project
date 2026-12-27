@@ -63,7 +63,7 @@ This dashboard serves as a decision-support tool for hospital administrators, fi
 ## 📸 Dashboard Previews
 
 ### 1. Patient & Financial Overview
-![Patient and Financial Overview](image_page1.png)
+![Patient and Financial Overview](https://github.com/kavita-analytics/Healthcare-Dashboard-Project/blob/main/Patient%20Analysis.png)
 
 ### 2. Hospital & Recovery Performance
 ![Hospital and Recovery Performance](image_page2.png)
